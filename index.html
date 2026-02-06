@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>سانیا ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+margin:0;
+font-family:"Segoe UI",sans-serif;
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(1px 1px at 10% 20%,white,transparent),
+radial-gradient(1.5px 1.5px at 40% 70%,white,transparent),
+radial-gradient(1px 1px at 80% 30%,white,transparent);
+opacity:.6;
+}
+.slide{display:none;max-width:92%;padding:20px;animation:fade 1s ease;z-index:2}
+.slide.active{display:block}
+@keyframes fade{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+h1{font-size:2.2rem}
+p{font-size:1.3rem;line-height:2}
+button{
+margin:12px;padding:12px 28px;font-size:1.1rem;
+border:none;border-radius:30px;
+background:white;color:#203a43;font-weight:bold;cursor:pointer
+}
+.gif{width:240px;max-width:85%;border-radius:18px;margin:15px 0}
+.heart{position:fixed;bottom:-40px;animation:up 7s linear forwards}
+.big{font-size:64px}.small{font-size:26px}
+@keyframes up{to{transform:translateY(-120vh);opacity:0}}
+.sparkle{position:fixed;top:-10px;font-size:12px;animation:fall 8s linear forwards}
+@keyframes fall{to{transform:translateY(120vh);opacity:0}}
+.rose{position:fixed;top:-30px;font-size:28px;animation:rose 10s linear forwards}
+@keyframes rose{to{transform:translateY(120vh) rotate(360deg);opacity:0}}
+.kiss{font-size:5rem;animation:pulse 1s infinite alternate}
+@keyframes pulse{to{transform:scale(1.2)}}
+</style>
+</head>
+
+<body onclick="startMusic()">
+
+<audio id="music" loop>
+<source src="tum-hi-ho.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SLIDE 1 -->
+<div class="slide active">
+<h1>ہیلو سانیا بیبی ❤️</h1>
+<img class="gif" src="https://media.giphy.com/media/ASd0Ukj0y3qMM/giphy.gif">
+<p>یہ چھوٹی سی دنیا<br>صرف تمہارے لیے ہے 💖</p>
+<button onclick="next()">اگلا 💞</button>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide">
+<img class="gif" src="https://media.giphy.com/media/1BcfiGlOGXzQ2/giphy.gif">
+<p>تمہارا نام لیتے ہی<br>دل خود مسکرا دیتا ہے 😊</p>
+<button onclick="next()">❤️</button>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide">
+<img class="gif" src="https://media.giphy.com/media/26BRzozg4TCBXv6QU/giphy.gif">
+<p>تم میرے دن کی خوشی ہو<br>اور دل کا سکون 💕</p>
+<button onclick="next()">😍</button>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide">
+<img class="gif" src="https://media.giphy.com/media/3o6ZsS8GFJKJeJoRQ4/giphy.gif">
+<p>تم ساتھ ہو تو<br>سب کچھ خوبصورت لگتا ہے 😌</p>
+<button onclick="next()">🙈</button>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="slide">
+<img class="gif" src="https://media.giphy.com/media/5GoVLqeAOo6PK/giphy.gif">
+<p>تمہارا ساتھ<br>میری سب سے بڑی طاقت ہے 💙</p>
+<button onclick="next()">💞</button>
+</div>
+
+<!-- SLIDE 6 -->
+<div class="slide">
+<img class="gif" src="https://media.giphy.com/media/l0HlFZ3c4NENSLQRi/giphy.gif">
+<p>میں تمہیں دل سے چاہتا ہوں<br>بے وجہ، بے حد ❤️</p>
+<button onclick="next()">🥹</button>
+</div>
+
+<!-- SLIDE 7 -->
+<div class="slide">
+<img class="gif" src="https://media.giphy.com/media/3oriO6qJiXajN0TyDu/giphy.gif">
+<p>سانیا 😌<br>تم میری سب سے خوبصورت عادت ہو</p>
+<button onclick="next()">😏</button>
+</div>
+
+<!-- SLIDE 8 -->
+<div class="slide">
+<img class="gif" src="https://media.giphy.com/media/l4FGuhL4U2WyjdkaY/giphy.gif">
+<p>سانیا ❤️<br>کیا تم میری زندگی کا حصہ بنو گی؟</p>
+<button onclick="next()">ہاں 😘</button>
+<button id="no" onmouseover="move()">نہیں 💔</button>
+</div>
+
+<!-- SLIDE 9 -->
+<div class="slide">
+<img class="gif" src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
+<p>میں وعدہ کرتا ہوں<br>تمہیں ہمیشہ خاص رکھوں گا 💖</p>
+<button onclick="next()">🙈</button>
+</div>
+
+<!-- SLIDE 10 FINAL -->
+<div class="slide">
+<h1>سانیا ❤️</h1>
+<img class="gif" src="https://media.giphy.com/media/3o7abldj0b3rxrZUxW/giphy.gif">
+<p>
+ہاتھ میں پھول تھامے 🌹<br>
+دل میں صرف تم ❤️<br><br>
+اگر میں یہ گلاب تمہیں دوں…<br>
+تو کیا تم مجھے اپنا دل دے دو گی؟ 😏
+</p>
+<button onclick="yesLove()">ہاں 🙈❤️</button>
+<button id="finalNo" onmouseover="moveFinal()">نہیں 😜</button>
+<div id="loveResult" style="display:none;">
+<div class="kiss">💐💋</div>
+<p>مجھے پتا تھا 😌❤️<br>یہ دل پہلے ہی میرا تھا 💞</p>
+</div>
+</div>
+
+<script>
+let slides=document.querySelectorAll(".slide"),i=0,started=false,big=true;
+let music=document.getElementById("music");
+
+function next(){slides[i].classList.remove("active");i++;if(i<slides.length)slides[i].classList.add("active")}
+function startMusic(){if(!started){music.play().catch(()=>{});started=true}}
+function move(){let b=document.getElementById("no");b.style.position="absolute";b.style.left=Math.random()*80+"%";b.style.top=Math.random()*80+"%"}
+function moveFinal(){let b=document.getElementById("finalNo");b.style.position="absolute";b.style.left=Math.random()*80+"%";b.style.top=Math.random()*80+"%"}
+function yesLove(){document.getElementById("loveResult").style.display="block"}
+
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart "+(big?"big":"small");h.innerHTML="💙";
+h.style.left=Math.random()*80+"vw";
+document.body.appendChild(h);setTimeout(()=>h.remove(),7000);big=!big;
+},2500);
+
+setInterval(()=>{
+let s=document.createElement("div");
+s.className="sparkle";s.innerHTML="✨";
+s.style.left=Math.random()*100+"vw";
+document.body.appendChild(s);setTimeout(()=>s.remove(),8000);
+},1300);
+
+setInterval(()=>{
+let r=document.createElement("div");
+r.className="rose";r.innerHTML="🌹";
+r.style.left=Math.random()*90+"vw";
+document.body.appendChild(r);setTimeout(()=>r.remove(),10000);
+},3500);
+</script>
+
+</body>
+</html>
